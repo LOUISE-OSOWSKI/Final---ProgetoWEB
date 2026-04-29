@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-gradient: linear-gradient(135deg, #0f766e 0%, #16a34a 100%);
+    --bg-color: #f4faf6;
+    --card-bg: #ffffff;
+    --card-border: #e2e8f0;
+    --card-radius: 18px;
+    --text-main: #1b2a22;
+    --green-light-bg: #ecfdf5;
+    --green-light-border: #a7f3d0;
+    --green-light-text: #065f46;
+    --green-dark-bg: #064e3b;
+    --green-dark-text: #ecfdf5;
+    --tag-active: #10b981;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.trackly-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 2rem;
+    background: var(--primary-gradient);
+    color: white;
+    box-shadow: 0 4px 12px rgba(15, 118, 110, 0.2);
+}
+
+.trackly-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.trackly-logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+}
+
+.trackly-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.trackly-tagline {
+    font-size: 0.8rem;
+    opacity: 0.85;
+}
+
+.trackly-nav ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.trackly-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.2rem 0;
+    transition: 0.2s;
+}
+
+.trackly-nav a:hover {
+    border-bottom: 2px solid white;
+}
+
+.trackly-main {
+    display: flex;
+    flex: 1;
+    gap: 1.5rem;
+    padding: 2rem;
+    max-width: 1300px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.trackly-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    flex: 2.5;
+}
+
+.trackly-card {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: var(--card-radius);
+    border: 1px solid var(--card-border);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+}
+
+.green-card {
+    background: var(--green-light-bg);
+    border: 1px solid var(--green-light-border);
+}
+
+.green-card h2 {
+    font-size: 2.25rem;
+    color: #064e3b;
+    margin-bottom: 1rem;
+    letter-spacing: -0.02em;
+}
+
+.tracking-form {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    align-items: flex-end;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #064e3b;
+}
+
+.tracking-form input, .tracking-form select {
+    padding: 0.75rem;
+    border-radius: 8px;
+    border: 1px solid #a7f3d0;
+    background: white;
+    width: 100%;
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-primary {
+    background: #0f766e;
+    color: white;
+    box-shadow: 0 4px 14px rgba(15,118,110,0.3);
+}
+
+.btn-primary:hover { transform: translateY(-2px); }
+
+.btn-ghost {
+    background: white;
+    color: #0f766e;
+    border: 1px solid #0f766e;
+}
+
+.tips-grid {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.tip-card {
+    flex: 1;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 14px;
+    border: 1px solid var(--card-border);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.tip-card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.06); }
+
+.tip-icon { font-size: 2rem; display: block; margin-bottom: 10px; }
+
+.tip-card.organic { border-top: 5px solid #8b4513; }
+.tip-card.recyclable { border-top: 5px solid #16a34a; }
+.tip-card.electronic { border-top: 5px solid #2563eb; }
+
+.trackly-aside {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    padding: 1.75rem;
+    background: var(--green-dark-bg);
+    color: var(--green-dark-text);
+    border-radius: var(--card-radius);
+    height: fit-content;
+}
+
+.telemetry-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem 1rem;
+    background: rgba(255,255,255,0.08);
+    border-radius: 8px;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+.telemetry-item .value { color: white; font-weight: 600; }
+
+.trackly-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 2rem;
+    background: #0f172a;
+    color: #cbd5e1;
+    font-size: 0.85rem;
+    margin-top: auto;
+}
+
+@media (max-width: 900px) {
+    .trackly-main { flex-direction: column; }
+    .tips-grid { flex-direction: column; }
+    .tracking-form { flex-direction: column; align-items: stretch; }
+}

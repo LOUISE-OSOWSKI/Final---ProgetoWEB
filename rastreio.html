@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trackly — Monitoramento</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="trackly">
+    <header class="trackly-header">
+        <div class="trackly-brand">
+            <div class="trackly-logo">♻️</div>
+            <div>
+                <h1 class="trackly-title">Trackly</h1>
+                <p class="trackly-tagline">Rastreio inteligente de coleta de lixo</p>
+            </div>
+        </div>
+        <nav class="trackly-nav">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="rastreio.html">Rastreio</a></li>
+                <li><a href="#agenda">Agenda</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="trackly-main">
+        <div class="trackly-content">
+            <section class="trackly-card green-card">
+                <h2>Rastreie a coleta da sua rua</h2>
+                <p>Informe seu CEP e o tipo de resíduo para ver onde está o caminhão de coleta agora.</p>
+                <div class="tracking-form">
+                    <div class="form-group">
+                        <label>CEP</label>
+                        <input type="text" placeholder="00000-000">
+                    </div>
+                    <div class="form-group">
+                        <label>Tipo de coleta</label>
+                        <select>
+                            <option>Orgânico</option>
+                            <option>Reciclável</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary">🔍 Rastrear</button>
+                </div>
+            </section>
+
+            <section class="trackly-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                    <h2 style="font-size: 1.5rem; color: #064e3b;">Status da coleta</h2>
+                    <span style="background: #10b981; color: white; padding: 4px 12px; border-radius: 999px; font-size: 0.8rem; font-weight: 600;">● Em andamento</span>
+                </div>
+                <div style="height: 300px; background: #e2e8f0; border-radius: 12px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; background-image: radial-gradient(#cbd5e1 1px, transparent 1px); background-size: 20px 20px;">
+                    <div style="font-size: 2.5rem; animation: bounce 2s infinite;">🚛</div>
+                </div>
+            </section>
+        </div>
+
+        <aside class="trackly-aside">
+            <h3>Veículo de coleta</h3>
+            <div class="telemetry-item"><span>Placa</span><span class="value">TRK-2026</span></div>
+            <div class="telemetry-item"><span>Motorista</span><span class="value">Carlos M.</span></div>
+            <div class="telemetry-item"><span>Equipe</span><span class="value">3 coletores</span></div>
+            <div class="telemetry-item"><span>Capacidade</span><span class="value">68%</span></div>
+            <div class="telemetry-item"><span>Rota</span><span class="value">Setor Norte 04</span></div>
+            <div style="margin-top: 20px; font-size: 0.85rem; padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 10px; border-left: 3px solid #10b981;">
+                🔔 <strong>Ative os alertas!</strong> Receba uma notificação 10 min antes do caminhão chegar.
+            </div>
+        </aside>
+    </main>
+
+    <footer class="trackly-footer">
+        <div>© 2026 <strong>Trackly</strong> — Gestão de Resíduos</div>
+        <div>Desenvolvido por <strong>LOUISE OSOWSKI</strong></div>
+    </footer>
+    <style>@keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }</style>
+</body>
+</html>
